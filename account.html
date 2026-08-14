@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta ="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NPC - Account</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f7fb;
+            color: #222;
+        }
+
+        .container {
+            max-width: 600px;
+            min-height: 100vh;
+            margin: auto;
+            background: white;
+        }
+
+        /* Header */
+
+        header {
+            background: #168de2;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .profile-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 15px;
+            border-radius: 50%;
+            background: white;
+            color: #168de2;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        header h1 {
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 14px;
+        }
+
+        /* Back button */
+
+        .back {
+            display: block;
+            margin: 20px;
+            color: #168de2;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Profile */
+
+        .profile {
+            margin: 20px;
+            padding: 25px;
+            background: white;
+            border-radius: 15px;
+
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        .profile h2 {
+            margin-bottom: 20px;
+            color: #168de2;
+        }
+
+        .info {
+            padding: 16px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .info:last-child {
+            border-bottom: none;
+        }
+
+        .label {
+            display: block;
+            color: #777;
+            font-size: 13px;
+            margin-bottom: 6px;
+        }
+
+        .value {
+            font-size: 17px;
+            font-weight: bold;
+        }
+
+        /* Account menu */
+
+        .account-menu {
+            margin: 20px;
+        }
+
+        .account-menu h2 {
+            margin-bottom: 15px;
+            color: #168de2;
+        }
+
+        .menu-item {
+            display: block;
+            padding: 18px;
+            margin-bottom: 12px;
+
+            background: white;
+            border-radius: 12px;
+
+            text-decoration: none;
+            color: #222;
+
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+
+        .menu-item:hover {
+            background: #eef7ff;
+        }
+
+        .logout {
+            color: #d33;
+        }
+
+        /* Footer */
+
+        footer {
+            margin-top: 30px;
+            padding: 20px;
+            text-align: center;
+            background: #168de2;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="profile-icon">
+            NPC
+        </div>
+
+        <h1>My Account</h1>
+
+        <p>Manage your NPC account</p>
+
+    </header>
+
+
+    <!-- BACK TO HOME -->
+
+    <a class="back" href="index.html">
+        ← Back to Home
+    </a>
+
+
+    <!-- PROFILE INFORMATION -->
+
+    <div class="profile">
+
+        <h2>Profile Information</h2>
+
+
+        <div class="info">
+
+            <span class="label">
+                Full Name
+            </span>
+
+            <span class="value">
+                Your Name
+            </span>
+
+        </div>
+
+
+        <div class="info">
+
+            <span class="label">
+                User ID
+            </span>
+
+            <span class="value">
+                NPC000001
+            </span>
+
+        </div>
+
+
+        <div class="info">
+
+            <span class="label">
+                Phone Number
+            </span>
+
+            <span class="value">
+                08000000000
+            </span>
+
+        </div>
+
+
+        <div class="info">
+
+            <span class="label">
+                Email
+            </span>
+
+            <span class="value">
+                example@email.com
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- ACCOUNT SETTINGS -->
+
+    <div class="account-menu">
+
+        <h2>Account Settings</h2>
+
+
+        <a href="#" class="menu-item">
+            👤 Edit Profile
+        </a>
+
+
+        <a href="#" class="menu-item">
+            🔐 Security
+        </a>
+
+
+        <a href="#" class="menu-item">
+            🔔 Notifications
+        </a>
+
+
+        <a href="#" class="menu-item">
+            📋 Transaction History
+        </a>
+
+
+        <a href="#" class="menu-item logout">
+            🚪 Logout
+        </a>
+
+    </div>
+
+
+    <footer>
+        © 2026 NPC
+    </footer>
+
+</div>
+
+</body>
+</html>

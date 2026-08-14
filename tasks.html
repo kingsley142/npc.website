@@ -1,0 +1,145 @@
+What <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NPC - Tasks</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f7fb;
+            color: #222;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+            min-height: 100vh;
+            background: white;
+            padding-bottom: 30px;
+        }
+
+        header {
+            background: #168de2;
+            color: white;
+            padding: 25px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 14px;
+        }
+
+        .back {
+            display: block;
+            margin: 20px;
+            text-decoration: none;
+            color: #168de2;
+            font-weight: bold;
+        }
+
+        .task {
+            margin: 15px 20px;
+            padding: 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border: 1px solid #eee;
+        }
+
+        .task h2 {
+            font-size: 19px;
+            margin-bottom: 10px;
+        }
+
+        .task p {
+            color: #777;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        .task button {
+            border: none;
+            background: #168de2;
+            color: white;
+            padding: 11px 20px;
+            border-radius: 7px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .task button:hover {
+            opacity: 0.9;
+        }
+
+        .message {
+            display: none;
+            margin-top: 12px;
+            padding: 10px;
+            background: #eef7ff;
+            border-radius: 7px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>NPC Tasks</h1>
+        <p>View the tasks available on the platform</p>
+    </header>
+
+    <a class="back" href="index.html">← Back to Home</a>
+
+    <div class="task">
+        <h2>Task 1</h2>
+        <p>Complete this sample task to learn how the NPC task system works.</p>
+        <button onclick="showMessage('message1')">View Task</button>
+        <div class="message" id="message1">
+            This is a demonstration task. More information can be added here later.
+        </div>
+    </div>
+
+    <div class="task">
+        <h2>Task 2</h2>
+        <p>Another sample task for the NPC platform.</p>
+        <button onclick="showMessage('message2')">View Task</button>
+        <div class="message" id="message2">
+            This is another demonstration task.
+        </div>
+    </div>
+
+    <div class="task">
+        <h2>Task 3</h2>
+        <p>Additional task information can be displayed here.</p>
+        <button onclick="showMessage('message3')">View Task</button>
+        <div class="message" id="message3">
+            This is a demonstration task.
+        </div>
+    </div>
+
+</div>
+
+<script>
+function showMessage(id) {
+    document.getElementById(id).style.display = "block";
+}
+</script>
+
+</body>
+</html>
